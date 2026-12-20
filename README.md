@@ -10,4 +10,4 @@ London-based freelance technical writer and former GoCardless software engineer.
 - [Kubernetes and cloud](https://www.mostafawrites.com/technical-writer-kubernetes-cloud)
 - [Auth, security and databases](https://www.mostafawrites.com/technical-writer-auth-security-databases)
 
-Portfolio: [mostafawrites.com/blog](https://www.mostafawrites.com/blog) · Work with me: [mostafawrites.com/service](https://www.mostafawrites.com/service)
+Portfolio: [mostafawrites.com/blog](https://www.mostafawrites.com/blog) · [Selected work on GitHub](https://github.com/mostafaibrahim17/technical-writing-portfolio) · Work with me: [mostafawrites.com/service](https://www.mostafawrites.com/service)
